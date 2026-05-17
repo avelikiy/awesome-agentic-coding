@@ -39,6 +39,7 @@ Inspired by the structure and polish of [Awesome Claude Agents](https://github.c
 * [franken_agent_detection](https://github.com/Dicklesworthstone/franken_agent_detection) - A Rust utility for detecting installed coding-agent connectors, useful when building agent-aware automation and orchestration layers.
 * [frankenterm](https://github.com/Dicklesworthstone/frankenterm) - A terminal hypervisor for AI agent swarms that captures pane state and exposes a JSON API for coordinating large coding-agent fleets.
 * [Goose](https://github.com/block/goose) - Block's open-source local coding agent focused on practical developer workflows, extensibility, and programmable assistant behavior.
+* [great_cto](https://github.com/avelikiy/great_cto) - A multi-agent SDLC plugin for Claude Code with 34 specialist reviewer agents, 25 archetypes, and 10 auto-attaching compliance packs (PCI, HIPAA, FDA SaMD, NYC AEDT, GDPR, voice, clinical, drug-discovery, lending, robotics).
 * [Kilo Code](https://github.com/Kilo-Org/kilocode) - An open-source agentic engineering platform centered on coding-agent workflows for building, shipping, and iterating quickly.
 * [LangChain](https://github.com/langchain-ai/langchain) - A broad application framework for connecting LLMs to tools, retrieval, and workflows, with deep ecosystem coverage for agentic application development.
 * [LangGraph](https://github.com/langchain-ai/langgraph) - LangChain's graph-based runtime for durable, stateful, and inspectable agent workflows where control flow and recovery matter.
