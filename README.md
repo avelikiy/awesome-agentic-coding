@@ -67,6 +67,7 @@ Inspired by the structure and polish of [Awesome Claude Agents](https://github.c
 * [SWE-agent](https://github.com/SWE-agent/SWE-agent) - A software engineering agent that takes GitHub issues and attempts to fix them automatically using an LLM-driven coding loop.
 * [Terminator](https://github.com/steipete/Terminator) - A terminal babysitter for killing hung tabs and jobs, useful when unattended coding-agent runs get stuck.
 * [tmuxwatch](https://github.com/steipete/tmuxwatch) - A lightweight TUI for watching tmux sessions, useful when supervising terminal-based coding agents.
+* [ucode](https://github.com/omdixit23/ucode-agent) - A terminal coding agent that needs no API key or account (or runs on Ollama offline), and checks its own work with type checks, related tests and by opening and clicking the app it built.
 * [ultimate_bug_scanner](https://github.com/Dicklesworthstone/ultimate_bug_scanner) - A large pattern-based bug scanner designed to run as a coding-agent quality guardrail.
 * [vibe_cockpit](https://github.com/Dicklesworthstone/vibe_cockpit) - A real-time monitoring dashboard for AI coding fleets, focused on session health and output visibility.
 * [VibeMeter](https://github.com/steipete/VibeMeter) - A cost tracker for AI coding tools such as Cursor and OpenAI-backed workflows.
